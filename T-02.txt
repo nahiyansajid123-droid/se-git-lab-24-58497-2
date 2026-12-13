@@ -1,0 +1,12 @@
+Card ID: T-02
+Title: Log in with my registered email and password
+
+User Story:
+
+As a customer,
+I want to log in with my registered email and password,
+So that I can access my personalized dashboard.
+
+Acceptance Criteria:
+
+1. Successful authentication redirects to the customer dashboard.
