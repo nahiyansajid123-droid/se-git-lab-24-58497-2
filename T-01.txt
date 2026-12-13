@@ -1,0 +1,12 @@
+Card ID: T-01
+Title: Register an account with my personal details
+
+User Story:
+
+As a customer,
+I want to register an account with my personal details,
+So that I can access customer booking services.
+
+Acceptance Criteria:
+
+1. A verification email with an activation code is sent.
